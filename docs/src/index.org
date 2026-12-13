@@ -1,0 +1,14 @@
+#+TITLE: cl-xml-kit
+=cl-xml-kit= provides bounded XML parsing, pull events, an immutable DOM, serialization, and source-preserving editing for SBCL.
+
+* Dependencies
+The runtime dependencies are [[https://github.com/nerima-lisp/cl-codec-kit][=cl-codec-kit=]] and [[https://github.com/nerima-lisp/cl-parser-kit][=cl-parser-kit=]]. Tests use [[https://github.com/nerima-lisp/cl-weave][=cl-weave=]], and repository scripts use [[https://github.com/nerima-lisp/cl-host-kit][=cl-host-kit=]].
+
+* Documentation
+The two GitHub links below open files on =main=, the branch used to build the published documentation site.
+
+- [[file:api.org][API reference]] lists every exported symbol and its contract.
+- [[file:architecture.org][Architecture]] covers the parser, data model, public APIs, and resource controls.
+- [[file:migration.org][Migration to 2.0.0]] records the exported API changes and export comparison.
+- [[https://github.com/nerima-lisp/cl-xml-kit/blob/main/README.org#quick-start][README quick start]] shows how to load the system and parse XML.
+- [[https://github.com/nerima-lisp/cl-xml-kit/blob/main/benchmark/README.org][Benchmark guide]] covers benchmark runs and the XMLConf, coverage, and mutation checks.

@@ -1,0 +1,9 @@
+#+TITLE: cl-xml-kit
+#+DESCRIPTION: Bounded XML toolkit for Common Lisp with cl-codec-kit and cl-parser-kit dependencies.
+#+SITE_URL: https://nerima-lisp.github.io/cl-xml-kit/
+#+REPO_URL: https://github.com/nerima-lisp/cl-xml-kit
+
+- [[file:src/index.org][Home]]
+- [[file:src/api.org][API reference]]
+- [[file:src/architecture.org][Architecture]]
+- [[file:src/migration.org][Migration to 2.0.0]]

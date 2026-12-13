@@ -1,4 +1,4 @@
-;;;; Entry point of the cl-xml-kit benchmark. See benchmark/README.md.
+;;;; Entry point of the cl-xml-kit benchmark. See benchmark/README.org.
 
 (require :asdf)
 
