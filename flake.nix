@@ -18,12 +18,12 @@
     };
 
     cl-weave = {
-      url = "github:nerima-lisp/cl-weave/v1.4.0";
+      url = "github:nerima-lisp/cl-weave/v1.6.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     cl-host-kit = {
-      url = "github:nerima-lisp/cl-host-kit/v0.2.5";
+      url = "github:nerima-lisp/cl-host-kit/v0.3.1";
       inputs = {
         cl-nix-forge.follows = "cl-nix-forge";
         cl-weave.follows = "cl-weave";
