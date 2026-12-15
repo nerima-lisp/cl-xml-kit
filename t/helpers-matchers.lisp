@@ -1,4 +1,11 @@
 (in-package #:cl-xml-kit/test)
+(defun call-with-test-snapshots (thunk)
+  (host-kit:with-temporary-directory (directory)
+    (uiop:copy-file
+     (asdf:system-relative-pathname "cl-xml-kit/test" "t/__snapshots__/snapshots.sexp")
+     (merge-pathnames "snapshots.sexp" directory))
+    (let ((cl-weave:*snapshot-directory* directory))
+      (funcall thunk))))
 
 (defun capture-condition (thunk &optional (type 'xml-kit-error))
   "Call THUNK and return the condition of TYPE that it signals, or NIL when it returns.

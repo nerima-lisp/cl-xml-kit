@@ -77,7 +77,7 @@
   :homepage "https://github.com/nerima-lisp/cl-xml-kit"
   :bug-tracker "https://github.com/nerima-lisp/cl-xml-kit/issues"
   :source-control (:git "https://github.com/nerima-lisp/cl-xml-kit.git")
-  :depends-on ("cl-xml-kit" "cl-weave")
+  :depends-on ("cl-xml-kit" "cl-weave" "cl-host-kit")
   :pathname "t"
   :serial t
   :components ((:file "package")

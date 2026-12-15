@@ -42,9 +42,8 @@ undeclared namespaces, and empty elements, PIs, comments, and CDATA boundaries."
 
   (it "matches the nested namespace serialization snapshot"
     (let ((serialized (xml->string (parse-xml (nth 1 +round-trip-sources+)))))
-      (let ((cl-weave:*snapshot-directory*
-              (asdf:system-relative-pathname "cl-xml-kit/test" "t/__snapshots__/")))
-        (expect serialized :to-match-snapshot "serializer/nested-namespaces")))))
+      (call-with-test-snapshots
+        (lambda () (expect serialized :to-match-snapshot "serializer/nested-namespaces"))))))
 
 (defun round-trip-whitespace-strings ()
   "Return every string of one to three characters over a, space, tab, line feed, and carriage return."

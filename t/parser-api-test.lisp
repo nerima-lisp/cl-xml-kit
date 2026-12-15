@@ -21,10 +21,8 @@
     (let ((events (mapcar (function xml-event-type)
                           (pull-events
                            "<!--b--><?p d?><!DOCTYPE r><r>a<![CDATA[x]]><x/>b</r><!--e-->"))))
-      (let ((cl-weave:*snapshot-directory*
-              (asdf:system-relative-pathname
-               "cl-xml-kit/test" "t/__snapshots__/")))
-        (expect events :to-match-snapshot-sequence "parser/mixed-content"))))
+      (call-with-test-snapshots
+        (lambda () (expect events :to-match-snapshot-sequence "parser/mixed-content")))))
 
   (it "keeps a parser fatal after malformed input"
     (let ((parser (make-xml-parser "<r>")))

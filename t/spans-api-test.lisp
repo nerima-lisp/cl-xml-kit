@@ -57,9 +57,8 @@
                (nreverse slices))))
     (let ((expected (slices (spans-fixture-with +spans-lf+))))
       (expect (length expected) :to-be-greater-than 30)
-      (let ((cl-weave:*snapshot-directory*
-              (asdf:system-relative-pathname "cl-xml-kit/test" "t/__snapshots__/")))
-        (expect expected :to-match-snapshot "spans/fixture-slices"))
+      (call-with-test-snapshots
+        (lambda () (expect expected :to-match-snapshot "spans/fixture-slices")))
       (expect (mapcar (function collapse) (slices (spans-fixture-with +spans-crlf+)))
               :to-equal expected)
       (expect (mapcar (function collapse) (slices (spans-fixture-with +spans-cr+)))
